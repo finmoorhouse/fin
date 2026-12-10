@@ -1,6 +1,6 @@
 ---
-title: Defending made-up numbers
-permalink: /writing/p-doom/
+title: Odds on the unprecedented
+permalink: /writing/made-up-numbers/
 tags:
  - writing
 date: 2026-12-10
