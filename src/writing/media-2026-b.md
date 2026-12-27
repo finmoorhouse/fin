@@ -4,10 +4,10 @@ permalink: /writing/media-2026-b/
 tags:
  - writing
 date: 2026-12-27
-shareImage: writing/media-2026-a/monet
+shareImage: writing/media-2026-b/waving-goodbye
 ---
 
-The reading, listening, and watching I most enjoyed from the first half of 2026.
+The reading, listening, and watching I most enjoyed from the second half of 2026.
 
 Ordering remains arbitrary. Let me know if you find something from this list that you end up liking!
 
@@ -114,7 +114,7 @@ I [keep track](https://rateyourmusic.com/collection/finm/r0.5-5.0,ss.dd) of thin
 - [Minding the Gap](https://letterboxd.com/film/minding-the-gap/)[^13]
 - [The Invite](https://letterboxd.com/film/the-invite-2026/)
 - [You Can See Everything](https://letterboxd.com/film/you-can-see-everything/)
-- [Rachel Hunger](https://letterboxd.com/film/rachael-hunger/)
+- [Rachael Hunger](https://letterboxd.com/film/rachael-hunger/)
 
 [^12]: The characters are largely unlikeable and the plot is indifferent to their motives anyway. It was also basically traumatising to watch. But I'm still thinking about it! For fans of *Stalker* and the Book of Job.
 
