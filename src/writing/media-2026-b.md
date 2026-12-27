@@ -7,9 +7,7 @@ date: 2026-12-27
 shareImage: writing/media-2026-b/waving-goodbye
 ---
 
-The reading, listening, and watching I most enjoyed from the second half of 2026.
-
-Ordering remains arbitrary. Let me know if you find something from this list that you end up liking!
+The reading, listening, and watching I most enjoyed from the second half of 2026. Ordering remains arbitrary!
 
 ## Books
 
