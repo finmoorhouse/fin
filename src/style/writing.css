@@ -461,6 +461,14 @@
   }
 }
 
+/* Album covers in the media-highlights posts: half the usual image size in the
+   footnote list. Matched on the Cloudinary folder so that other posts' footnote
+   images keep their full width; `!important` beats the shortcode's inline
+   max-width. The margin copies are sized by the gutter and aren't affected. */
+.footnotes img[src*="/writing/media-"] {
+  max-width: min(100%, 300px) !important;
+}
+
 .side-nav {
   background: transparent;
   display: block;
